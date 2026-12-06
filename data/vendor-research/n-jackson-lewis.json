@@ -1,0 +1,91 @@
+{
+  "checks": [
+    {
+      "detail": null,
+      "field": "source:https://www.jacksonlewis.com/locations/san-francisco",
+      "pass": true
+    },
+    {
+      "detail": null,
+      "field": "source:https://en.wikipedia.org/wiki/Jackson_Lewis",
+      "pass": true
+    },
+    {
+      "detail": null,
+      "field": "phone",
+      "pass": true
+    },
+    {
+      "detail": null,
+      "field": "address",
+      "pass": true
+    },
+    {
+      "detail": null,
+      "field": "legalName",
+      "pass": true
+    },
+    {
+      "detail": null,
+      "field": "website",
+      "pass": true
+    }
+  ],
+  "key": "n-jackson-lewis",
+  "modelId": "claude-sonnet-5-5",
+  "promptVersion": "vendor-research.v3.md",
+  "publishable": true,
+  "research": {
+    "confidence": "high",
+    "identitySignals": [
+      "Name matches the law firm Jackson Lewis P.C., which has a San Francisco office at 50 California Street (firm's own San Francisco office page). The agenda also gives San Francisco, CA.",
+      "The firm practices labor and employment law and advises employers. This fits OUSD's 'Legal, compliance & risk' contract through the General Counsel's office, and the agenda calls it a 'Law Firm'.",
+      "Wikipedia lists the firm as a professional corporation named Jackson Lewis P.C., which matches the agenda's legal name format 'Jackson Lewis P.C.'"
+    ],
+    "key": "n-jackson-lewis",
+    "notes": "Phone and address are for the San Francisco office, which is the location in the agenda. They are not the firm's national headquarters. Headquarters (New York) comes from Wikipedia and the Best Lawyers listing. I did not check the California Secretary of State or SAM.gov registries, so the entity number and UEI are null. No general email was found. EIN is null because the firm is not a nonprofit.",
+    "profile": {
+      "address": "50 California Street, 9th Floor, San Francisco, CA 94111",
+      "caEntityNumber": null,
+      "ein": null,
+      "email": null,
+      "headquarters": "New York, NY",
+      "legalName": "Jackson Lewis P.C.",
+      "orgType": "company",
+      "phone": "415-394-9400",
+      "samUei": null,
+      "summary": "Jackson Lewis P.C. is a law firm that focuses on labor and employment law. It advises employers on workplace legal issues and also helps with immigration matters. Founded in 1958, it has more than 1,100 attorneys in offices across the United States, including San Francisco.",
+      "website": "https://www.jacksonlewis.com"
+    },
+    "sources": [
+      {
+        "supports": [
+          "phone",
+          "address",
+          "website"
+        ],
+        "title": "San Francisco - Jackson Lewis",
+        "url": "https://www.jacksonlewis.com/locations/san-francisco"
+      },
+      {
+        "supports": [
+          "legalName",
+          "summary",
+          "orgType",
+          "headquarters",
+          "website"
+        ],
+        "title": "Jackson Lewis - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jackson_Lewis"
+      }
+    ]
+  },
+  "researchedAt": "2026-12-05",
+  "review": {
+    "key": "n-jackson-lewis",
+    "notes": "This is the right firm. Jackson Lewis P.C. is a labor and employment law firm, and its own San Francisco office page lists the same address (50 California Street, 9th Floor, San Francisco, CA 94111) and phone number (415-394-9400) as the profile. The San Francisco location matches the agenda, and the services fit the agenda's 'Law Firm' contract through the General Counsel's office. Wikipedia supports every other field: the legal name, professional corporation type, New York headquarters, website, 1958 founding date, more than 1,125 attorneys, and the employment and immigration focus. The summary is neutral and leaves out the commentary in the sources.",
+    "sameOrganization": true,
+    "unsupportedFields": [],
+    "verdict": "confirmed"
+  }
+}

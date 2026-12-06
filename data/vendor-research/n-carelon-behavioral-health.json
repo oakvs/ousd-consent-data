@@ -1,0 +1,104 @@
+{
+  "checks": [
+    {
+      "detail": null,
+      "field": "source:https://www.carelonbehavioralhealth.com/",
+      "pass": true
+    },
+    {
+      "detail": null,
+      "field": "source:https://cybhi.carelonbehavioralhealth.com/about-us/",
+      "pass": true
+    },
+    {
+      "detail": null,
+      "field": "source:https://www.sec.gov/Archives/edgar/data/1156039/000115603925000010/exhibit21-20241231forform1.htm",
+      "pass": true
+    },
+    {
+      "detail": null,
+      "field": "source:https://en.wikipedia.org/wiki/Carelon_Behavioral_Health",
+      "pass": true
+    },
+    {
+      "detail": null,
+      "field": "legalName",
+      "pass": true
+    },
+    {
+      "detail": null,
+      "field": "website",
+      "pass": true
+    }
+  ],
+  "key": "n-carelon-behavioral-health",
+  "modelId": "claude-sonnet-5-5",
+  "promptVersion": "vendor-research.v3.md",
+  "publishable": true,
+  "research": {
+    "confidence": "high",
+    "identitySignals": [
+      "Name match: the SEC subsidiary list (Elevance Health Form 10-K exhibit) names 'Carelon Behavioral Health, Inc.', formerly Beacon Health Options, Inc., a Virginia corporation. The agenda uses the same name.",
+      "Purpose match: Carelon Behavioral Health is the third-party administrator for California's Children and Youth Behavioral Health Initiative (CYBHI) school-linked fee schedule. Its CYBHI data use agreements are with school districts, and Care Solace is a school behavioral-health partner. This matches the agenda item, a Data Use Agreement naming Care Solace under Student health, support & family services.",
+      "Other California school districts, including Pasadena Unified and Fresno Unified, have approved a data use agreement with 'Carelon Behavioral Health, Inc.' for the CYBHI. The agreement template is hosted on carelonbehavioralhealth.com.",
+      "The agenda gives no city, so location could not be used as a signal."
+    ],
+    "key": "n-carelon-behavioral-health",
+    "notes": "Left blank on purpose: phone, email, address, headquarters, and the EIN, California entity number and SAM UEI. Public pages disagree on the headquarters (Boston, MA per Wikipedia; Ashburn, VA per a data aggregator). The contact pages found were for specific programs, such as CYBHI provider relations and a provider claims PO box, not a general corporate line. Carelon has several related entities, including 'Carelon Behavioral Health of California, Inc.' (a separate California health plan entity). Any registry lookup should use the Virginia corporation 'Carelon Behavioral Health, Inc.' and should not mix in the other entities. The Wikipedia page was cited for context only, and the registry and company pages carry the facts.",
+    "profile": {
+      "address": null,
+      "caEntityNumber": null,
+      "ein": null,
+      "email": null,
+      "headquarters": null,
+      "legalName": "Carelon Behavioral Health, Inc.",
+      "orgType": "company",
+      "phone": null,
+      "samUei": null,
+      "summary": "Carelon Behavioral Health is a behavioral health company, formerly called Beacon Health Options, and a subsidiary of Elevance Health. It manages mental health and substance use care and connects people to networks of licensed providers. In California it serves as the third-party administrator for the statewide Children and Youth Behavioral Health Initiative fee schedule program.",
+      "website": "https://www.carelonbehavioralhealth.com/"
+    },
+    "sources": [
+      {
+        "supports": [
+          "website",
+          "summary",
+          "orgType"
+        ],
+        "title": "Carelon Behavioral Health",
+        "url": "https://www.carelonbehavioralhealth.com/"
+      },
+      {
+        "supports": [
+          "summary"
+        ],
+        "title": "About Us - CA CYBHI TPA - Carelon Behavioral Health",
+        "url": "https://cybhi.carelonbehavioralhealth.com/about-us/"
+      },
+      {
+        "supports": [
+          "legalName",
+          "orgType"
+        ],
+        "title": "Elevance Health Exhibit 21 - Subsidiaries",
+        "url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603925000010/exhibit21-20241231forform1.htm"
+      },
+      {
+        "supports": [
+          "summary",
+          "orgType"
+        ],
+        "title": "Carelon Behavioral Health - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Carelon_Behavioral_Health"
+      }
+    ]
+  },
+  "researchedAt": "2026-12-05",
+  "review": {
+    "key": "n-carelon-behavioral-health",
+    "notes": "This is the right organization. Elevance's SEC Exhibit 21 lists Carelon Behavioral Health, Inc. as a Virginia corporation. The company site confirms the former Beacon Health Options name and the Elevance link, and the CYBHI page confirms its role as California's statewide fee-schedule administrator, which fits a district data use agreement involving Care Solace. The summary is neutral and broadly supported, but its words 'mental health and substance use' and 'licensed providers' are a reasonable reading of 'behavioral health' and 'provider network' rather than wording the cited pages use.",
+    "sameOrganization": true,
+    "unsupportedFields": [],
+    "verdict": "confirmed"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "checks": [
+    {
+      "detail": null,
+      "field": "source:https://www.falck.us/contact-us/",
+      "pass": true
+    },
+    {
+      "detail": null,
+      "field": "source:https://www.falck.us/about-us/locations/falck-northern-california/",
+      "pass": true
+    },
+    {
+      "detail": null,
+      "field": "source:https://www.nlrb.gov/case/32-RC-275992",
+      "pass": true
+    },
+    {
+      "detail": null,
+      "field": "phone",
+      "pass": true
+    },
+    {
+      "detail": null,
+      "field": "address",
+      "pass": true
+    },
+    {
+      "detail": null,
+      "field": "legalName",
+      "pass": true
+    },
+    {
+      "detail": null,
+      "field": "website",
+      "pass": true
+    }
+  ],
+  "key": "n-falck-northern-california",
+  "modelId": "claude-sonnet-5-5",
+  "promptVersion": "vendor-research.v3.md",
+  "publishable": true,
+  "research": {
+    "confidence": "high",
+    "identitySignals": [
+      "Name match: the agenda's 'Falck Northern California Corp.' matches the employer name 'FALCK NORTHERN CALIFORNIA CORP.' in a National Labor Relations Board case record, located in Hayward, CA.",
+      "Location match: the agenda says Hayward, CA, and Falck's own site lists its Northern California office at 28333 Industrial Blvd., Hayward, CA 94545.",
+      "Service match: Falck Northern California runs ambulance and emergency medical services in Alameda County, which fits an agreement for EMT student clinical ride-along placements with an ambulance company."
+    ],
+    "key": "n-falck-northern-california",
+    "notes": "The California Secretary of State entity number, SAM.gov UEI and a general email were not found, so those fields are null. EIN does not apply because this is a for-profit company. The website is the parent Falck USA site, which has a page for the Northern California location. The legal name is confirmed only by an NLRB case record. It was not checked against a Secretary of State record. Other directories list different local phone numbers and addresses, such as 23133 Kidder St. Only the Falck site's contact details were used.",
+    "profile": {
+      "address": "28333 Industrial Blvd., Hayward, CA 94545",
+      "caEntityNumber": null,
+      "ein": null,
+      "email": null,
+      "headquarters": "Hayward, CA",
+      "legalName": "Falck Northern California Corp.",
+      "orgType": "company",
+      "phone": "(877) 685-3553",
+      "samUei": null,
+      "summary": "Falck Northern California is the Northern California operation of Falck USA, part of the global Falck emergency response and healthcare company. It provides basic and advanced life support ambulance services, including responding to 911 calls, for Alameda County residents.",
+      "website": "https://www.falck.us"
+    },
+    "sources": [
+      {
+        "supports": [
+          "phone",
+          "address",
+          "website"
+        ],
+        "title": "Falck US - Contact us",
+        "url": "https://www.falck.us/contact-us/"
+      },
+      {
+        "supports": [
+          "summary",
+          "headquarters",
+          "phone",
+          "orgType"
+        ],
+        "title": "Falck US - Falck in Northern California",
+        "url": "https://www.falck.us/about-us/locations/falck-northern-california/"
+      },
+      {
+        "supports": [
+          "legalName",
+          "headquarters"
+        ],
+        "title": "FALCK NORTHERN CALIFORNIA CORP.",
+        "url": "https://www.nlrb.gov/case/32-RC-275992"
+      }
+    ]
+  },
+  "researchedAt": "2026-12-05",
+  "review": {
+    "key": "n-falck-northern-california",
+    "notes": "The NLRB case record names the employer 'FALCK NORTHERN CALIFORNIA CORP.' in Hayward, CA, with a site at 28333 Industrial Rd. Falck's own pages list the Northern California/Alameda County office at 28333 Industrial Blvd., Hayward, with phone (877) 685-3553, and describe its 911 ambulance service (basic and advanced life support) for Alameda County, which fits the EMT ride-along agreement. The summary is neutral and backed by the Falck site, including its 'global market leader in emergency response and healthcare' line, though Hayward is the local office and Falck USA's headquarters is in Orange, CA.",
+    "sameOrganization": true,
+    "unsupportedFields": [],
+    "verdict": "confirmed"
+  }
+}
