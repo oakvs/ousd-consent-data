@@ -1,0 +1,105 @@
+{
+  "checks": [
+    {
+      "detail": "HTTP 403 (fields supported only by this page will be dropped)",
+      "field": "source:https://www.sfsu.edu/about",
+      "pass": false
+    },
+    {
+      "detail": "HTTP 403 (fields supported only by this page will be dropped)",
+      "field": "source:https://www.sfsu.edu/about/contact-us",
+      "pass": false
+    },
+    {
+      "detail": "HTTP 403 (fields supported only by this page will be dropped)",
+      "field": "source:https://gcoe.sfsu.edu/prek-12-community-partners",
+      "pass": false
+    },
+    {
+      "detail": "every page cited for \"phone\" failed to load",
+      "field": "phone",
+      "pass": false
+    },
+    {
+      "detail": "every page cited for \"address\" failed to load",
+      "field": "address",
+      "pass": false
+    },
+    {
+      "detail": "every page cited for \"legalName\" failed to load",
+      "field": "legalName",
+      "pass": false
+    },
+    {
+      "detail": "website returned HTTP 403",
+      "field": "website",
+      "pass": false
+    }
+  ],
+  "key": "n-trustees-of-california-state-university-san-francisco-state-university",
+  "modelId": "claude-sonnet-5-5",
+  "promptVersion": "vendor-research.v3.md",
+  "publishable": false,
+  "research": {
+    "confidence": "high",
+    "identitySignals": [
+      "The agenda names the vendor as the Trustees of the California State University (San Francisco State University). sfsu.edu describes San Francisco State University as a public university in the California State University system.",
+      "The agenda gives San Francisco, CA. SF State's main campus is at 1600 Holloway Avenue, San Francisco, CA 94132.",
+      "SF State's Graduate College of Education page says it partners with PreK-12 schools and community organizations. This fits an education-related service agreement with a school district's Community Schools and Student Services Department, though the page doesn't mention Oakland or OUSD."
+    ],
+    "key": "n-trustees-of-california-state-university-san-francisco-state-university",
+    "notes": "The agenda's contracting party is the Trustees of the California State University, the legal body for the CSU system. The profile describes the San Francisco State University campus, and legalName reflects the name shown on sfsu.edu. I did not check the California Secretary of State or SAM.gov, so the entity number and UEI are null. EIN is null because this is a public agency. No general email was found, so email is null. The pages I read don't mention Oakland or OUSD, so the services signal is circumstantial. The identity match rests mainly on the agenda's explicit SF State name and its San Francisco location.'",
+    "profile": {
+      "address": "1600 Holloway Avenue, San Francisco, CA 94132",
+      "caEntityNumber": null,
+      "ein": null,
+      "email": null,
+      "headquarters": "San Francisco, CA",
+      "legalName": "San Francisco State University",
+      "orgType": "public_agency",
+      "phone": "(415) 338-1111",
+      "samUei": null,
+      "summary": "San Francisco State University is a public university in the California State University system. It serves about 21,000 students on its campus in San Francisco and was founded in 1899 as a teacher-training school. It offers bachelor's, master's and credential programs, and its Graduate College of Education partners with PreK-12 schools and community organizations.",
+      "website": "https://www.sfsu.edu"
+    },
+    "sources": [
+      {
+        "supports": [
+          "summary",
+          "orgType",
+          "website",
+          "headquarters",
+          "legalName"
+        ],
+        "title": "About SFSU",
+        "url": "https://www.sfsu.edu/about"
+      },
+      {
+        "supports": [
+          "phone",
+          "address",
+          "legalName"
+        ],
+        "title": "Contact Us - San Francisco State University",
+        "url": "https://www.sfsu.edu/about/contact-us"
+      },
+      {
+        "supports": [
+          "summary"
+        ],
+        "title": "PreK-12 & Community Partners - Graduate College of Education",
+        "url": "https://gcoe.sfsu.edu/prek-12-community-partners"
+      }
+    ]
+  },
+  "researchedAt": "2026-12-06",
+  "review": {
+    "key": "n-trustees-of-california-state-university-san-francisco-state-university",
+    "notes": "I'm confirming this profile. The agenda names San Francisco State University in San Francisco, and sfsu.edu backs the summary (21,000 students, founded in 1899 as a teacher-training school, undergraduate, graduate and credential programs), the San Francisco address and the (415) 338-1111 phone number. I dropped legalName because the contracting party is legally the Trustees of the California State University; 'San Francisco State University' is the campus name. Two minor wording gaps remain: the cited pages say 'undergraduate and graduate programs' rather than bachelor's and master's, and the Graduate College of Education page lists partnerships with 'schools, districts, clinics and community agencies' rather than using the summary's 'PreK-12' wording.",
+    "sameOrganization": true,
+    "unsupportedFields": [
+      "legalName"
+    ],
+    "verdict": "confirmed"
+  }
+}
