@@ -1,0 +1,105 @@
+{
+  "checks": [
+    {
+      "detail": "HTTP 403 (fields supported only by this page will be dropped)",
+      "field": "source:https://www.sfsu.edu/about/contact-us",
+      "pass": false
+    },
+    {
+      "detail": null,
+      "field": "source:https://bulletin.sfsu.edu/about-sfsu/csu/trustees/",
+      "pass": true
+    },
+    {
+      "detail": "HTTP 403 (fields supported only by this page will be dropped)",
+      "field": "source:https://cpage.sfsu.edu/inclusion",
+      "pass": false
+    },
+    {
+      "detail": "every page cited for \"phone\" failed to load",
+      "field": "phone",
+      "pass": false
+    },
+    {
+      "detail": "every page cited for \"address\" failed to load",
+      "field": "address",
+      "pass": false
+    },
+    {
+      "detail": null,
+      "field": "legalName",
+      "pass": true
+    },
+    {
+      "detail": "website returned HTTP 403",
+      "field": "website",
+      "pass": false
+    }
+  ],
+  "key": "n-trustees-of-california-state-university-csu-san-francisco",
+  "modelId": "claude-sonnet-5-5",
+  "promptVersion": "vendor-research.v3.md",
+  "publishable": true,
+  "research": {
+    "confidence": "high",
+    "identitySignals": [
+      "The agenda name 'Trustees of the California State University (CSU San Francisco)' matches the legal body that governs the CSU system. 'CSU San Francisco' refers to its campus, San Francisco State University (SF State), whose pages describe it as a California State University campus.",
+      "SF State's Center for Pathways and Global Education (CPaGE) Inclusion Program page lists Oakland Unified School District as a community partner.",
+      "SF State is a public university in the Bay Area. This fits a service agreement with OUSD's Community Schools and Student Services Department, and the agenda gives no location that contradicts it."
+    ],
+    "key": "n-trustees-of-california-state-university-csu-san-francisco",
+    "notes": "The legal contracting entity is the CSU Board of Trustees, whose system office is the Chancellor's Office in Long Beach, CA. The contact details given here are for the San Francisco State University campus, which the agenda names. No general email was found, so email is null. I did not look up registry IDs (EIN, California entity number, SAM UEI) and left them null. CSU is a state public university system, so a California Secretary of State entity number may not apply. The calstate.edu campus page could not be fetched, so it is not cited.",
+    "profile": {
+      "address": "1600 Holloway Avenue, San Francisco, CA 94132",
+      "caEntityNumber": null,
+      "ein": null,
+      "email": null,
+      "headquarters": "San Francisco, CA",
+      "legalName": "Trustees of the California State University",
+      "orgType": "public_agency",
+      "phone": "(415) 338-1111",
+      "samUei": null,
+      "summary": "The California State University (CSU) is a public university system in California, and its Board of Trustees is the legal body that contracts on behalf of its campuses. San Francisco State University is one CSU campus, offering undergraduate and graduate programs and partnering with Bay Area school districts.",
+      "website": "https://www.sfsu.edu"
+    },
+    "sources": [
+      {
+        "supports": [
+          "phone",
+          "address",
+          "website",
+          "headquarters",
+          "summary",
+          "orgType"
+        ],
+        "title": "Contact Us | San Francisco State University",
+        "url": "https://www.sfsu.edu/about/contact-us"
+      },
+      {
+        "supports": [
+          "legalName",
+          "orgType"
+        ],
+        "title": "Trustees of the California State University | San Francisco State University Bulletin",
+        "url": "https://bulletin.sfsu.edu/about-sfsu/csu/trustees/"
+      },
+      {
+        "supports": [
+          "summary"
+        ],
+        "title": "SFSU Inclusion Program | CPaGE, San Francisco State University",
+        "url": "https://cpage.sfsu.edu/inclusion"
+      }
+    ]
+  },
+  "researchedAt": "2026-12-15",
+  "review": {
+    "key": "n-trustees-of-california-state-university-csu-san-francisco",
+    "notes": "The agenda names the CSU Trustees with the San Francisco campus. The cited SFSU pages back the campus address, phone, website and undergraduate/graduate programs, and CPaGE lists OUSD, SFUSD and Albany USD as community partners, which supports the summary. I dropped headquarters: the profile's legal name is the Trustees, and the cited bulletin gives their address as Long Beach (401 Golden Shore), so 'San Francisco, CA' is misleading for that entity. The summary's line that the Trustees contract for the campuses is accurate and well known, but no cited source states it outright.",
+    "sameOrganization": true,
+    "unsupportedFields": [
+      "headquarters"
+    ],
+    "verdict": "confirmed"
+  }
+}
