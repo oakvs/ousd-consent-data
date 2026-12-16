@@ -1,7 +1,7 @@
 /**
  * Polite Legistar Web API client.
  *
- * - Identifies itself with a User-Agent carrying the site URL.
+ * - Identifies itself with a User-Agent carrying the site's address.
  * - Caps concurrency, backs off exponentially on 429/5xx (max 5 tries).
  * - Caches every response on disk by URL, so backfills are re-runnable
  *   without re-hitting Legistar. Pass `{ fresh: true }` for live data
@@ -17,7 +17,8 @@ export const LEGISTAR_BASE = 'https://webapi.legistar.com/v1/ousd'
 export const LEGISTAR_WEB = 'https://ousd.legistar.com'
 
 const CACHE_DIR = path.join(process.cwd(), '.cache', 'legistar')
-export const USER_AGENT = `oakvs-consent-tracker/0.1 (+${siteConfig.url}/consent-tracker/about)`
+// No URL scheme: since December 2026 Legistar's edge answers 403 to a User-Agent holding "https://".
+export const USER_AGENT = `oakvs-consent-tracker/0.1 (${new URL(siteConfig.url).host}/consent-tracker/about)`
 const MAX_CONCURRENCY = 4
 const MAX_TRIES = 5
 
