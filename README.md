@@ -6,7 +6,7 @@ The data backs the [Consent Report Tracker on the Oakland vs. the World blog](ht
 
 The blog and this tracker are independent projects. It isn't an official OUSD platform and isn't affiliated with the district. All engineering, compute and hosting costs are donated by [Aleph](https://aleph.dev).
 
-<!-- generated:stats -->As of December 17, 2026, it covers 167 Board meetings, from August 14, 2019 to December 16, 2026. That's 12,446 consent items authorizing $2.04 billion in spending, plus $510.3 million in grants and other money coming in, across 2,244 vendors and partners. Not counted in those totals: $257.4 million in grant applications, $153.3 million in budget allocations such as Measure N and G1 plans, and $3.76 billion in payroll and vendor checks the Board ratified after they were paid.<!-- /generated:stats -->
+<!-- generated:stats -->As of December 18, 2026, it covers 167 Board meetings, from August 14, 2019 to December 16, 2026. That's 12,446 consent items authorizing $2.04 billion in spending, plus $510.3 million in grants and other money coming in, across 2,244 vendors and partners. Not counted in those totals: $257.4 million in grant applications, $153.3 million in budget allocations such as Measure N and G1 plans, and $3.76 billion in payroll and vendor checks the Board ratified after they were paid.<!-- /generated:stats -->
 
 ## Why this exists
 
