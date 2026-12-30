@@ -1,0 +1,114 @@
+{
+  "checks": [
+    {
+      "detail": "HTTP 403 (fields supported only by this page will be dropped)",
+      "field": "source:https://www.bbb.org/us/ca/oakland/profile/environmental-consulting/acc-environmental-consultants-inc-1116-134029",
+      "pass": false
+    },
+    {
+      "detail": null,
+      "field": "source:https://www.accenv.com/wp-content/uploads/2021/12/ACCEnvironmental.pdf",
+      "pass": true
+    },
+    {
+      "detail": null,
+      "field": "source:https://www.highergov.com/awardee/acc-environmental-consultants-inc-10243301/",
+      "pass": true
+    },
+    {
+      "detail": null,
+      "field": "source:https://resources.finalsite.net/images/v1692100524/ousdorg/vghn7vn5sxtngxjzdovm/list_Pre-QualifiedPools-2022-MasterListofConsultantsv17RasofJune.pdf",
+      "pass": true
+    },
+    {
+      "detail": "every page cited for \"phone\" failed to load",
+      "field": "phone",
+      "pass": false
+    },
+    {
+      "detail": null,
+      "field": "samUei",
+      "pass": true
+    },
+    {
+      "detail": "every page cited for \"legalName\" failed to load",
+      "field": "legalName",
+      "pass": false
+    },
+    {
+      "detail": null,
+      "field": "website",
+      "pass": true
+    }
+  ],
+  "key": "v-26008",
+  "modelId": "claude-sonnet-5-5",
+  "promptVersion": "vendor-research.v3.md",
+  "publishable": false,
+  "research": {
+    "confidence": "high",
+    "identitySignals": [
+      "The name matches exactly: ACC Environmental Consultants, Inc., an environmental consulting company in Oakland, CA. The company's own Statement of Qualifications, the BBB profile and the SAM.gov-derived registry pages all show this.",
+      "OUSD's Facilities Planning and Management pre-qualified consultant list names ACC Environmental Consultants, Inc. in the hazardous material abatement consulting pool. This matches the agenda title 'Hazardous Material Abatement Consulting Services'.",
+      "The company's services include asbestos, lead and other hazardous-material consulting. This matches the OUSD facilities contracts for the Washington/Sankofa Early Childhood Center.",
+      "The Oakland location and phone number are the same on the company's own document, BBB and the SAM.gov-derived pages."
+    ],
+    "key": "v-26008",
+    "notes": "I set the street address to null because the cited pages did not show it in a form I could verify exactly. Several sources, including BBB, list it as 7977 Capwell Dr, Suite 100, Oakland, CA 94621. The California Secretary of State entity number was not found, and I did not search that registry directly. The EIN is null because this is a for-profit company. I found no general email address, only named staff addresses. The UEI comes from a third-party aggregator of SAM.gov data (HigherGov). The agenda text gave no city, so the match rests on the name, the OUSD consultant pool listing and the service type.",
+    "profile": {
+      "address": null,
+      "caEntityNumber": null,
+      "ein": null,
+      "email": null,
+      "headquarters": "Oakland, CA",
+      "legalName": "ACC Environmental Consultants, Inc.",
+      "orgType": "company",
+      "phone": "(510) 638-8400",
+      "samUei": "LXRZGPJKTNL1",
+      "summary": "ACC Environmental Consultants, Inc. is an employee-owned environmental consulting firm founded in 1986. It provides services such as asbestos consulting and other environmental and regulatory compliance work for building owners and public agencies. It has offices in California, Washington and Oregon.",
+      "website": "https://www.accenv.com"
+    },
+    "sources": [
+      {
+        "supports": [
+          "legalName",
+          "phone",
+          "headquarters"
+        ],
+        "title": "ACC Environmental Consultants, Inc. - BBB Business Profile",
+        "url": "https://www.bbb.org/us/ca/oakland/profile/environmental-consulting/acc-environmental-consultants-inc-1116-134029"
+      },
+      {
+        "supports": [
+          "summary",
+          "orgType",
+          "website"
+        ],
+        "title": "ACC Environmental Consultants, Inc. Statement of Qualifications (company website)",
+        "url": "https://www.accenv.com/wp-content/uploads/2021/12/ACCEnvironmental.pdf"
+      },
+      {
+        "supports": [
+          "samUei"
+        ],
+        "title": "ACC Environmental Consultants - HigherGov (SAM.gov registration data)",
+        "url": "https://www.highergov.com/awardee/acc-environmental-consultants-inc-10243301/"
+      },
+      {
+        "supports": [],
+        "title": "OUSD Facilities Planning and Management Pre-Qualified Pools Master List of Consultants",
+        "url": "https://resources.finalsite.net/images/v1692100524/ousdorg/vghn7vn5sxtngxjzdovm/list_Pre-QualifiedPools-2022-MasterListofConsultantsv17RasofJune.pdf"
+      }
+    ]
+  },
+  "researchedAt": "2026-12-30",
+  "review": {
+    "key": "v-26008",
+    "notes": "This is the right organization: ACC Environmental Consultants, Inc. of Oakland appears in OUSD's hazardous material abatement consulting pool, and the BBB page, company SOQ and HigherGov page confirm its legal name, phone, Oakland headquarters, website, company type and UEI. I rejected it because the summary says the firm has offices in Washington and Oregon, but none of the cited sources show that; the SOQ lists only offices in Oakland and Los Angeles. The summary needs to be rewritten without that claim.",
+    "sameOrganization": true,
+    "unsupportedFields": [
+      "summary"
+    ],
+    "verdict": "rejected"
+  }
+}
