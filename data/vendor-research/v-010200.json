@@ -1,0 +1,110 @@
+{
+  "checks": [
+    {
+      "detail": null,
+      "field": "source:https://www.rsm-de.com/about",
+      "pass": true
+    },
+    {
+      "detail": null,
+      "field": "source:https://www.rsm-de.com/contact",
+      "pass": true
+    },
+    {
+      "detail": "HTTP 403 (fields supported only by this page will be dropped)",
+      "field": "source:https://www.bizprofile.net/ca/walnut-creek/rogers-stringer-mcclelland-inc",
+      "pass": false
+    },
+    {
+      "detail": null,
+      "field": "email",
+      "pass": true
+    },
+    {
+      "detail": null,
+      "field": "address",
+      "pass": true
+    },
+    {
+      "detail": "every page cited for \"caEntityNumber\" failed to load",
+      "field": "caEntityNumber",
+      "pass": false
+    },
+    {
+      "detail": null,
+      "field": "legalName",
+      "pass": true
+    },
+    {
+      "detail": null,
+      "field": "website",
+      "pass": true
+    }
+  ],
+  "key": "v-010200",
+  "modelId": "claude-sonnet-5-5",
+  "promptVersion": "vendor-research.v3.md",
+  "publishable": true,
+  "research": {
+    "confidence": "high",
+    "identitySignals": [
+      "Name matches the agenda title: 'Rogers Stringer & McClelland, Inc.' is a registered California general corporation in Walnut Creek, CA (California Secretary of State data as shown by BizProfile).",
+      "The firm's website says it does commercial aquatic (pool) engineering and design. That matches OUSD's 'Oakland High School Pool Assessment' contract.",
+      "The firm is based in the San Francisco Bay Area (Walnut Creek, CA), near Oakland. Its website lists K12 projects."
+    ],
+    "key": "v-010200",
+    "notes": "The legal name is written with commas on the firm's own site. The agenda and the BizProfile registry copy omit the comma. The entity number (document number 4784051) comes from BizProfile, a third-party copy of California Secretary of State data. I did not check it on bizfileonline.sos.ca.gov, and the 'C' prefix is not shown. No main phone number appeared on the firm's own pages, so phone is null. I did not search for an EIN or SAM UEI because the firm is a for-profit company.",
+    "profile": {
+      "address": "1981 North Broadway, Suite 202, Walnut Creek, CA 94596",
+      "caEntityNumber": "4784051",
+      "ein": null,
+      "email": "info@rsm-de.com",
+      "headquarters": "Walnut Creek, CA",
+      "legalName": "Rogers, Stringer & McClelland, Inc.",
+      "orgType": "company",
+      "phone": null,
+      "samUei": null,
+      "summary": "A California engineering and design firm that specializes in commercial aquatic facilities. It provides engineering and architectural design for new and remodeled competitive and recreational pools and spas. It has offices in Northern and Southern California.",
+      "website": "https://www.rsm-de.com"
+    },
+    "sources": [
+      {
+        "supports": [
+          "legalName",
+          "summary",
+          "orgType",
+          "website"
+        ],
+        "title": "ABOUT US | RS+M",
+        "url": "https://www.rsm-de.com/about"
+      },
+      {
+        "supports": [
+          "email",
+          "address",
+          "headquarters",
+          "website"
+        ],
+        "title": "CONTACT | RS+M",
+        "url": "https://www.rsm-de.com/contact"
+      },
+      {
+        "supports": [
+          "caEntityNumber",
+          "headquarters",
+          "orgType"
+        ],
+        "title": "Rogers Stringer & Mcclelland, Inc. Walnut Creek, CA - filing information",
+        "url": "https://www.bizprofile.net/ca/walnut-creek/rogers-stringer-mcclelland-inc"
+      }
+    ]
+  },
+  "researchedAt": "2026-12-30",
+  "review": {
+    "key": "v-010200",
+    "notes": "The firm's About page uses the legal name 'Rogers, Stringer & McClelland, Inc.' and describes commercial aquatic (pool) engineering and design, which fits OUSD's Oakland High School Pool Assessment. BizProfile's copy of California Secretary of State data lists an active Walnut Creek general corporation, document number 4784051, at the same 1981 N. Broadway address shown on the firm's Contact page. The Contact page also supports the info@rsm-de.com email and the Northern and Southern California offices, the summary is neutral, and the entity number has been checked only against BizProfile, not the official state site.",
+    "sameOrganization": true,
+    "unsupportedFields": [],
+    "verdict": "confirmed"
+  }
+}

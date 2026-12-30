@@ -1,0 +1,135 @@
+{
+  "checks": [
+    {
+      "detail": null,
+      "field": "source:https://jaguarspeedinc.com/get-involved",
+      "pass": true
+    },
+    {
+      "detail": null,
+      "field": "source:https://jaguarspeedinc.com/",
+      "pass": true
+    },
+    {
+      "detail": "HTTP 403 (fields supported only by this page will be dropped)",
+      "field": "source:https://www.bizprofile.net/ca/oakland/jaguar-speed",
+      "pass": false
+    },
+    {
+      "detail": null,
+      "field": "source:https://www.guidestar.org/profile/82-1210796",
+      "pass": true
+    },
+    {
+      "detail": null,
+      "field": "phone",
+      "pass": true
+    },
+    {
+      "detail": null,
+      "field": "email",
+      "pass": true
+    },
+    {
+      "detail": null,
+      "field": "address",
+      "pass": true
+    },
+    {
+      "detail": null,
+      "field": "ein",
+      "pass": true
+    },
+    {
+      "detail": "every page cited for \"caEntityNumber\" failed to load",
+      "field": "caEntityNumber",
+      "pass": false
+    },
+    {
+      "detail": null,
+      "field": "legalName",
+      "pass": true
+    },
+    {
+      "detail": null,
+      "field": "website",
+      "pass": true
+    }
+  ],
+  "key": "v-010154",
+  "modelId": "claude-sonnet-5-5",
+  "promptVersion": "vendor-research.v3.md",
+  "publishable": true,
+  "research": {
+    "confidence": "high",
+    "identitySignals": [
+      "Name matches a registered California nonprofit public benefit corporation, 'Jaguar Speed' (Inc. in IRS and GuideStar records), EIN 82-1210796, based in Oakland, CA.",
+      "The organization's website says it offers barbering and introductory cosmetology training and entrepreneurship programs at Dewey Academy. This matches the agenda item 'Services Agreement 2026-2027 - Jaguar Speed, Inc. - Dewey Academy'.",
+      "The organization's About page says it collaborates with Oakland Unified.",
+      "It is an Oakland-based youth-serving nonprofit, which fits a services agreement paid from ESSA (Every Student Succeeds Act) school-improvement funds."
+    ],
+    "key": "v-010154",
+    "notes": "The address and phone come from the organization's own Contact page. Registry-based pages list different mailing addresses: PO Box 5561, Oakland, CA 94605 (GuideStar and the California Secretary of State mailing address), and a principal address of 2044 85th Avenue, Oakland, CA 94621. The website lists PO Box 3341, San Leandro. The California entity number 4001813 comes from the third-party aggregator bizprofile.net, which says it copies California Secretary of State data. It was not checked on bizfileonline.sos.ca.gov. The California registry name is 'Jaguar Speed' without 'Inc.'. No SAM.gov UEI was found.",
+    "profile": {
+      "address": "PO Box 3341, San Leandro, CA 94578",
+      "caEntityNumber": "4001813",
+      "ein": "82-1210796",
+      "email": "info@jaguarspeedinc.com",
+      "headquarters": "Oakland, CA",
+      "legalName": "Jaguar Speed Inc.",
+      "orgType": "nonprofit",
+      "phone": "(510) 557-0577",
+      "samUei": null,
+      "summary": "Jaguar Speed Inc. (JSI) is an Oakland nonprofit that began with youth track and field. It now also offers barber and cosmetology training, entrepreneurship and career readiness programs, and free diaper distribution for Bay Area families. It works with local schools and community groups in Oakland and San Leandro.",
+      "website": "https://jaguarspeedinc.com/"
+    },
+    "sources": [
+      {
+        "supports": [
+          "phone",
+          "email",
+          "address",
+          "legalName"
+        ],
+        "title": "Volunteer, Mentor or Contact JSI — Oakland Youth Programs",
+        "url": "https://jaguarspeedinc.com/get-involved"
+      },
+      {
+        "supports": [
+          "summary",
+          "website",
+          "orgType",
+          "legalName"
+        ],
+        "title": "Jaguar Speed Inc. (JSI)",
+        "url": "https://jaguarspeedinc.com/"
+      },
+      {
+        "supports": [
+          "caEntityNumber",
+          "headquarters",
+          "orgType"
+        ],
+        "title": "Jaguar Speed Oakland, CA - filing information",
+        "url": "https://www.bizprofile.net/ca/oakland/jaguar-speed"
+      },
+      {
+        "supports": [
+          "ein",
+          "headquarters",
+          "orgType"
+        ],
+        "title": "Jaguar Speed - GuideStar Profile",
+        "url": "https://www.guidestar.org/profile/82-1210796"
+      }
+    ]
+  },
+  "researchedAt": "2026-12-30",
+  "review": {
+    "key": "v-010154",
+    "notes": "This is the organization OUSD contracts with: JSI's own homepage lists its Barber / Intro to Cosmetology and Entrepreneurship program at Dewey Academy, which matches the agenda item, and GuideStar and bizprofile show an Oakland nonprofit with EIN 82-1210796 and CA entity no. 4001813. Every profile field appears in a cited source, the summary is neutral, and the phone and email are general business contacts. Two caveats: the entity number comes only from a third-party aggregator, and the registry name is 'Jaguar Speed' without 'Inc.'.",
+    "sameOrganization": true,
+    "unsupportedFields": [],
+    "verdict": "confirmed"
+  }
+}
