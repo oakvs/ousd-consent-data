@@ -1,0 +1,112 @@
+{
+  "checks": [
+    {
+      "detail": null,
+      "field": "source:https://www.victor.org/santa-rosa/",
+      "pass": true
+    },
+    {
+      "detail": null,
+      "field": "source:https://www.victor.org/locations/",
+      "pass": true
+    },
+    {
+      "detail": null,
+      "field": "source:https://www.guidestar.org/profile/94-2264395",
+      "pass": true
+    },
+    {
+      "detail": null,
+      "field": "phone",
+      "pass": true
+    },
+    {
+      "detail": null,
+      "field": "address",
+      "pass": true
+    },
+    {
+      "detail": null,
+      "field": "ein",
+      "pass": true
+    },
+    {
+      "detail": null,
+      "field": "legalName",
+      "pass": true
+    },
+    {
+      "detail": null,
+      "field": "website",
+      "pass": true
+    }
+  ],
+  "key": "v-004507",
+  "modelId": "claude-sonnet-5-5",
+  "promptVersion": "vendor-research.v3.md",
+  "publishable": true,
+  "research": {
+    "confidence": "high",
+    "identitySignals": [
+      "Agenda title names 'North Valley School, Victor Treatment Center'. Victor's Santa Rosa page says North Valley School is the non-public school affiliated with Victor Treatment Centers.",
+      "North Valley School is certified through the California Department of Education and serves students whose IEPs (Individualized Education Programs) call for a non-public school. This matches the Special Education funding and the 'Nonpublic, Nonsectarian School-Agency Services Master Contract'.",
+      "The registered nonprofit Victor Treatment Centers Inc (GuideStar/Candid, EIN 94-2264395) lists victor.org as its website. It is in Chico, CA, and its mission covers residential treatment and behavioral health services for youth.",
+      "Victor's own site lists an Oakland, CA office, in the same county OUSD serves."
+    ],
+    "key": "v-004507",
+    "notes": "The agenda gave no vendor name or location, only a contract title naming North Valley School and Victor Treatment Center. I treated them as one organization because North Valley School is Victor's affiliated school. The phone and address are Victor's Northern California administrative office in Chico. North Valley School's own line is (707) 523-2334, at 3164 Condo Court, Santa Rosa. I found no general email address. I did not look up the California Secretary of State entity number or the SAM.gov UEI. A SAM.gov listing for the Chico address appeared in search results as expired, so I left the UEI blank.",
+    "profile": {
+      "address": "1360 East Lassen Avenue, Chico, CA 95973",
+      "caEntityNumber": null,
+      "ein": "94-2264395",
+      "email": null,
+      "headquarters": "Chico, CA",
+      "legalName": "Victor Treatment Centers Inc",
+      "orgType": "nonprofit",
+      "phone": "(530) 893-0758",
+      "samUei": null,
+      "summary": "Victor Treatment Centers is a California nonprofit that provides behavioral health and foster care services for children and youth. It runs residential treatment programs and community-based mental health services in Northern and Southern California. It also operates North Valley School in Santa Rosa, a non-public school for students whose IEPs call for one.",
+      "website": "https://www.victor.org"
+    },
+    "sources": [
+      {
+        "supports": [
+          "summary",
+          "orgType"
+        ],
+        "title": "Santa Rosa - Victor",
+        "url": "https://www.victor.org/santa-rosa/"
+      },
+      {
+        "supports": [
+          "address",
+          "phone",
+          "headquarters",
+          "website"
+        ],
+        "title": "Locations - Victor",
+        "url": "https://www.victor.org/locations/"
+      },
+      {
+        "supports": [
+          "legalName",
+          "ein",
+          "website",
+          "headquarters",
+          "orgType",
+          "summary"
+        ],
+        "title": "Victor Treatment Centers Inc - GuideStar Profile",
+        "url": "https://www.guidestar.org/profile/94-2264395"
+      }
+    ]
+  },
+  "researchedAt": "2026-12-30",
+  "review": {
+    "key": "v-004507",
+    "notes": "This is the organization OUSD contracts with. The agenda title pairs North Valley School with Victor Treatment Center, Victor's Santa Rosa page calls North Valley School its affiliated non-public school, and the school's own report card lists it as 'North Valley School/Victor Treatment Center Inc.' The GuideStar page wouldn't load, so the legal name, EIN 94-2264395 and Chico headquarters were checked on ProPublica and Charity Navigator instead; the address, phone, website and summary match the cited Victor pages, and the summary is neutral.",
+    "sameOrganization": true,
+    "unsupportedFields": [],
+    "verdict": "confirmed"
+  }
+}

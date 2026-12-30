@@ -1,0 +1,97 @@
+{
+  "checks": [
+    {
+      "detail": null,
+      "field": "source:https://continuumcloud.com/contact/",
+      "pass": true
+    },
+    {
+      "detail": null,
+      "field": "source:https://continuumcloud.com/behavioral-health-software/welligent/",
+      "pass": true
+    },
+    {
+      "detail": null,
+      "field": "phone",
+      "pass": true
+    },
+    {
+      "detail": null,
+      "field": "email",
+      "pass": true
+    },
+    {
+      "detail": null,
+      "field": "address",
+      "pass": true
+    },
+    {
+      "detail": null,
+      "field": "legalName",
+      "pass": true
+    },
+    {
+      "detail": null,
+      "field": "website",
+      "pass": true
+    }
+  ],
+  "key": "v-009445",
+  "modelId": "claude-sonnet-5-5",
+  "promptVersion": "vendor-research.v3.md",
+  "publishable": true,
+  "research": {
+    "confidence": "high",
+    "identitySignals": [
+      "The company's name matches: ContinuumCloud, LLC (Welligent, part of ContinuumCloud) is a Tampa, FL software company that makes cloud-based electronic health record (EHR) software for behavioral health and human services.",
+      "An OUSD board agenda (April 9, 2025) lists an assignment of the district's Electronic Health Records System maintenance and support contract from Welligent, LLC to Continuum Cloud, LLC.",
+      "The 2026-27 OUSD item is a Services Agreement with Continuum Cloud LLC through the Health Services Department. That fits an EHR vendor that serves school-based health and mental health services.",
+      "The ContinuumCloud website describes Welligent as an EHR for school-based care, among other settings."
+    ],
+    "key": "v-009445",
+    "notes": "I found no registry entries (IRS, California Secretary of State or SAM.gov) for this company, so the EIN, California entity number and UEI are null. The company is headquartered in Florida. It is not a California-based vendor, and the agenda text gives no location. The legal name is taken from the company's website footer, which reads 'ContinuumCloud, LLC'. The OUSD agenda spells it 'Continuum Cloud, LLC'. The identity match relies on the name, the OUSD April 9, 2025 agenda (oaklandside.org/wp-content/uploads/2025/04/Agenda.pdf) showing the Welligent-to-Continuum Cloud assignment of the EHR contract, and the EHR product fit with the Health Services Department.",
+    "profile": {
+      "address": "100 S Ashley Dr, Suite 1500, Tampa, FL 33602",
+      "caEntityNumber": null,
+      "ein": null,
+      "email": "hello@continuumcloud.com",
+      "headquarters": "Tampa, FL",
+      "legalName": "ContinuumCloud, LLC",
+      "orgType": "company",
+      "phone": "(888) 871-1631",
+      "samUei": null,
+      "summary": "ContinuumCloud is a software company that makes cloud-based electronic health record (EHR) systems for behavioral health and human services organizations. Its Welligent EHR platform supports services such as mental health care, substance use treatment, foster care and school-based care.",
+      "website": "https://continuumcloud.com"
+    },
+    "sources": [
+      {
+        "supports": [
+          "website",
+          "phone",
+          "email",
+          "address",
+          "headquarters"
+        ],
+        "title": "Contact Us | Let's Get in Touch | ContinuumCloud",
+        "url": "https://continuumcloud.com/contact/"
+      },
+      {
+        "supports": [
+          "legalName",
+          "summary",
+          "orgType"
+        ],
+        "title": "Welligent",
+        "url": "https://continuumcloud.com/behavioral-health-software/welligent/"
+      }
+    ]
+  },
+  "researchedAt": "2026-12-30",
+  "review": {
+    "key": "v-009445",
+    "notes": "OUSD's April 9, 2025 agenda shows the district's Electronic Health Records System maintenance contract for the Health Services Department being assigned from Welligent, LLC to Continuum Cloud, LLC. ContinuumCloud's own site identifies Welligent as its cloud-based EHR for behavioral health and human services, including school-based care and foster care, and the site footer reads 'ContinuumCloud, LLC'. The contact page shows the Tampa headquarters address, the main phone line and the general inquiries email, and the summary is supported and neutral.",
+    "sameOrganization": true,
+    "unsupportedFields": [],
+    "verdict": "confirmed"
+  }
+}
