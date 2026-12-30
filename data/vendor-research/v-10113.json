@@ -1,0 +1,109 @@
+{
+  "checks": [
+    {
+      "detail": null,
+      "field": "source:https://degenkolb.com/offices/san-francisco/",
+      "pass": true
+    },
+    {
+      "detail": "HTTP 403 (fields supported only by this page will be dropped)",
+      "field": "source:https://www.bizprofile.net/ca/san-francisco/degenkolb-engineers",
+      "pass": false
+    },
+    {
+      "detail": null,
+      "field": "source:https://www.highergov.com/awardee/degenkolb-engineers-12640115/",
+      "pass": true
+    },
+    {
+      "detail": null,
+      "field": "phone",
+      "pass": true
+    },
+    {
+      "detail": null,
+      "field": "address",
+      "pass": true
+    },
+    {
+      "detail": "every page cited for \"caEntityNumber\" failed to load",
+      "field": "caEntityNumber",
+      "pass": false
+    },
+    {
+      "detail": null,
+      "field": "samUei",
+      "pass": true
+    },
+    {
+      "detail": null,
+      "field": "legalName",
+      "pass": true
+    },
+    {
+      "detail": null,
+      "field": "website",
+      "pass": true
+    }
+  ],
+  "key": "v-10113",
+  "modelId": "claude-sonnet-5-5",
+  "promptVersion": "vendor-research.v3.md",
+  "publishable": false,
+  "research": {
+    "confidence": "medium",
+    "identitySignals": [
+      "Name matches the agenda vendor: Degenkolb Engineers, a structural engineering firm founded in 1940 and incorporated in California in 1958 (state registry data via BizProfile, document number 0358620).",
+      "The firm's work (structural and seismic engineering) fits a demolition project engineering contract with OUSD Facilities Planning and Management.",
+      "The firm has an Oakland office at 1300 Clay St, which matches the project's location in Oakland. This came from search results that I did not fetch.",
+      "I found no page that directly links Degenkolb to OUSD or to 1025 2nd Avenue, and the agenda gave no city. That is why confidence is medium."
+    ],
+    "key": "v-10113",
+    "notes": "Needs human review before publishing. (1) No direct public link between Degenkolb and OUSD was found. (2) I hit the tool limit before I could fetch the firm's own About or Contact pages. I found no general email address. (3) The firm's website lists its headquarters at 345 California St, Suite 1000, San Francisco. The California registry data via BizProfile lists 375 Beale St, Suite 500, San Francisco, and other directories list Oakland addresses such as 1300 Clay St. I used the address from the firm's own website. (4) The entity number comes from a third-party mirror of the California Secretary of State registry, not from bizfileonline.sos.ca.gov. The California number is usually written with a 'C' prefix, so verify it. (5) The UEI comes from HigherGov, not SAM.gov directly. (6) The summary is deliberately brief. It rests on the firm's website, which describes the firm's offices. The 'structural engineering firm' description appeared in search results that I did not fetch. (7) No EIN is listed because the firm is a for-profit company.",
+    "profile": {
+      "address": "345 California Street, Suite 1000, San Francisco, CA 94104",
+      "caEntityNumber": "0358620",
+      "ein": null,
+      "email": null,
+      "headquarters": "San Francisco, CA",
+      "legalName": "Degenkolb Engineers",
+      "orgType": "company",
+      "phone": "415.392.6952",
+      "samUei": "D6JBGC66ANX9",
+      "summary": "Degenkolb Engineers is a structural engineering firm. It has offices in several U.S. cities and in Mexico, and its corporate headquarters is in San Francisco, California.",
+      "website": "https://degenkolb.com"
+    },
+    "sources": [
+      {
+        "supports": [
+          "website",
+          "phone",
+          "address",
+          "headquarters",
+          "summary",
+          "orgType",
+          "legalName"
+        ],
+        "title": "San Francisco, Corporate Headquarters - Degenkolb",
+        "url": "https://degenkolb.com/offices/san-francisco/"
+      },
+      {
+        "supports": [
+          "caEntityNumber",
+          "legalName"
+        ],
+        "title": "Degenkolb Engineers San Francisco, CA - filing information",
+        "url": "https://www.bizprofile.net/ca/san-francisco/degenkolb-engineers"
+      },
+      {
+        "supports": [
+          "samUei"
+        ],
+        "title": "Degenkolb Engineers (D6JBGC66ANX9)",
+        "url": "https://www.highergov.com/awardee/degenkolb-engineers-12640115/"
+      }
+    ]
+  },
+  "researchedAt": "2026-12-30",
+  "review": null
+}

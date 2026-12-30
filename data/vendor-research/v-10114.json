@@ -1,0 +1,124 @@
+{
+  "checks": [
+    {
+      "detail": null,
+      "field": "source:https://opencorporates.com/companies/us_ca/200917810014",
+      "pass": true
+    },
+    {
+      "detail": null,
+      "field": "source:https://www.calichi.com/contact",
+      "pass": true
+    },
+    {
+      "detail": null,
+      "field": "source:https://www.calichi.com/about",
+      "pass": true
+    },
+    {
+      "detail": null,
+      "field": "source:http://www.calichi.com",
+      "pass": true
+    },
+    {
+      "detail": null,
+      "field": "phone",
+      "pass": true
+    },
+    {
+      "detail": null,
+      "field": "address",
+      "pass": true
+    },
+    {
+      "detail": null,
+      "field": "caEntityNumber",
+      "pass": true
+    },
+    {
+      "detail": null,
+      "field": "legalName",
+      "pass": true
+    },
+    {
+      "detail": null,
+      "field": "website",
+      "pass": true
+    }
+  ],
+  "key": "v-10114",
+  "modelId": "claude-sonnet-5-5",
+  "promptVersion": "vendor-research.v3.md",
+  "publishable": true,
+  "research": {
+    "confidence": "high",
+    "identitySignals": [
+      "Name matches a California-registered company: CALICHI DESIGN GROUP, LLC, entity number 200917810014, active, Oakland, CA (OpenCorporates, which mirrors the CA Secretary of State record).",
+      "The company's website describes a civil engineering firm with its headquarters in Oakland, CA. This matches the agenda's 'Civil Engineering Consulting Services' for OUSD Facilities Planning and Management.",
+      "The registered address (3206 Hannah Street #3, Oakland) matches the Oakland HQ address on the company's own Contact page.",
+      "The company's About page includes a photo labeled as Fremont High School campus, which suggests work for Oakland schools. This is a weak signal."
+    ],
+    "key": "v-10114",
+    "notes": "The agenda lists both 'Calichi Design Group, LLC' and 'Calichi Design Group, Inc.' The registry shows only the LLC, so the legal name is given as the LLC. I did not list an email because the only one on the Contact page is a named person's address (reco@). I did not find a SAM.gov UEI. The company is for-profit, so there is no EIN. The CA entity number comes from OpenCorporates, not directly from the Secretary of State site.",
+    "profile": {
+      "address": "3206 Hannah Street #3, Oakland, CA 94608",
+      "caEntityNumber": "200917810014",
+      "ein": null,
+      "email": null,
+      "headquarters": "Oakland, CA",
+      "legalName": "CALICHI DESIGN GROUP, LLC",
+      "orgType": "company",
+      "phone": "(510) 250-7877",
+      "samUei": null,
+      "summary": "Calichi Design Group is a civil engineering firm founded in 2009 and headquartered in Oakland, California. It provides site civil engineering and dry utility (joint trench) design consulting. It has offices in Oakland, Portland, Hood River and Maui, and serves projects across the Western United States.",
+      "website": "https://calichi.com/"
+    },
+    "sources": [
+      {
+        "supports": [
+          "legalName",
+          "caEntityNumber",
+          "orgType",
+          "headquarters"
+        ],
+        "title": "CALICHI DESIGN GROUP, LLC - Entity Details :: OpenCorporates",
+        "url": "https://opencorporates.com/companies/us_ca/200917810014"
+      },
+      {
+        "supports": [
+          "phone",
+          "address",
+          "headquarters",
+          "website"
+        ],
+        "title": "Contact Calichi Design Group | (510) 250-7877",
+        "url": "https://www.calichi.com/contact"
+      },
+      {
+        "supports": [
+          "summary",
+          "orgType",
+          "headquarters"
+        ],
+        "title": "About Calichi — Civil Engineering Firm Since 2009",
+        "url": "https://www.calichi.com/about"
+      },
+      {
+        "supports": [
+          "website",
+          "summary"
+        ],
+        "title": "Site Civil & Dry Utility Engineering | Calichi Design Group",
+        "url": "http://www.calichi.com"
+      }
+    ]
+  },
+  "researchedAt": "2026-12-30",
+  "review": {
+    "key": "v-10114",
+    "notes": "The cited sources show this is the Oakland-based civil engineering firm OUSD contracts with: the CA registry entry for CALICHI DESIGN GROUP, LLC (200917810014) has the same Hannah Street address as the company's Oakland HQ, and the company's site names OUSD as a client and a local-business certifier and lists OUSD's Fremont High School campus among its projects. The cited pages support every profile field and every claim in the summary (founded 2009, Oakland HQ, site civil and dry utility work, four offices, Western US); the summary is neutral, and the 'Inc.' in one agenda title is likely a typo for the LLC.",
+    "sameOrganization": true,
+    "unsupportedFields": [],
+    "verdict": "confirmed"
+  }
+}
